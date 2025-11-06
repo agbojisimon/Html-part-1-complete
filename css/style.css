@@ -1,0 +1,40 @@
+ body {
+        margin: 10px;
+      }
+ .product {
+        background-color: #c4dcf3;
+        width: 300px;
+      }
+ul {
+  list-style-type: square;
+}
+#paragraph {
+  color: blue;
+}
+.box{
+  width: 200px;
+  height: 200px;
+  background-color: rgba(34, 55, 32, 0.7);
+}
+.course{
+  color: whitesmoke;
+  text-align: center;
+  font-size: 200%;
+}
+table, th, td {
+  border: none solid  #c4dcf3;
+  border-collapse: collapse;
+  padding: 8px;
+} 
+tfoot  th {
+  font-weight: bold;
+  text-align: left;
+}
+th{
+  color: white;
+  background-color: #427fef;
+}
+tr:nth-child(odd){
+  background-color: #eef7ff;
+  border: 1px solid #eef7ff;
+}
